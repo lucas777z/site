@@ -1,0 +1,481 @@
+ /* Configurações Globais */
+
+ :root {
+
+    --cor-principal: #007bff; /* Azul vibrante */
+    
+    --cor-secundaria: #0056b3;
+    
+    --cor-fundo: #f4f4f4;
+    
+    --cor-texto: #333;
+    
+    --cor-clara: #fff;
+    
+    }
+    
+    
+    
+    * {
+    
+    margin: 0;
+    
+    padding: 0;
+    
+    box-sizing: border-box;
+    
+    font-family: Arial, sans-serif;
+    
+    }
+    
+    
+    
+    .container {
+    
+    width: 90%;
+    
+    max-width: 1200px;
+    
+    margin: 0 auto;
+    
+    }
+    
+    
+    
+    a {
+    
+    text-decoration: none;
+    
+    color: var(--cor-texto);
+    
+    }
+    
+    
+    
+    .btn {
+    
+    display: inline-block;
+    
+    padding: 10px 20px;
+    
+    background-color: var(--cor-principal);
+    
+    color: var(--cor-clara);
+    
+    border-radius: 5px;
+    
+    transition: background-color 0.3s;
+    
+    }
+    
+    
+    
+    .btn:hover {
+    
+    background-color: var(--cor-secundaria);
+    
+    }
+    
+    
+    
+    /* 1. Cabeçalho */
+    
+    header {
+    
+    background-color: var(--cor-clara);
+    
+    padding: 15px 0;
+    
+    border-bottom: 1px solid #ddd;
+    
+    }
+    
+    
+    
+    header .container {
+    
+    display: flex;
+    
+    justify-content: space-between;
+    
+    align-items: center;
+    
+    }
+    
+    
+    
+    header h1 a {
+    
+    color: var(--cor-principal);
+    
+    font-size: 1.8em;
+    
+    }
+    
+    
+    
+    header nav ul {
+    
+    list-style: none;
+    
+    display: flex;
+    
+    gap: 20px;
+    
+    }
+    
+    
+    
+    header nav a:hover {
+    
+    color: var(--cor-principal);
+    
+    }
+    
+    
+    
+    .carrinho-busca i {
+    
+    font-size: 1.2em;
+    
+    margin-left: 15px;
+    
+    cursor: pointer;
+    
+    }
+    
+    
+    
+    /* 2. Banner */
+    
+    .banner {
+    
+    background: var(--cor-principal);
+    
+    color: var(--cor-clara);
+    
+    text-align: center;
+    
+    padding: 80px 20px;
+    
+    }
+    
+    
+    
+    .banner h2 {
+    
+    font-size: 2.5em;
+    
+    margin-bottom: 10px;
+    
+    }
+    
+    
+    
+    .banner p {
+    
+    margin-bottom: 30px;
+    
+    }
+    
+    
+    
+    /* 3. Produtos */
+    
+    .produtos {
+    
+    padding: 50px 0;
+    
+    text-align: center;
+    
+    }
+    
+    
+    
+    .produtos h2 {
+    
+    margin-bottom: 40px;
+    
+    font-size: 2em;
+    
+    color: var(--cor-principal);
+    
+    }
+    
+    
+    
+    .grid-produtos {
+    
+    display: grid;
+    
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    
+    gap: 30px;
+    
+    }
+    
+    
+    
+    .produto-item {
+    
+    background-color: var(--cor-clara);
+    
+    padding: 20px;
+    
+    border-radius: 8px;
+    
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    
+    }
+    
+    
+    
+    .produto-item img {
+    
+    width: 100%;
+    
+    height: auto;
+    
+    border-radius: 4px;
+    
+    margin-bottom: 15px;
+    
+    }
+    
+    
+    
+    .produto-item h3 {
+    
+    margin: 10px 0;
+    
+    color: var(--cor-secundaria);
+    
+    }
+    
+    
+    
+    .produto-item .preco {
+    
+    font-size: 1.5em;
+    
+    color: #e63946; /* Preço em destaque */
+    
+    font-weight: bold;
+    
+    margin-bottom: 15px;
+    
+    }
+    
+    
+    
+    .btn-comprar {
+    
+    display: block;
+    
+    padding: 10px;
+    
+    margin-top: 10px;
+    
+    background-color: #28a745; /* Botão de Ação Verde */
+    
+    color: var(--cor-clara);
+    
+    border-radius: 5px;
+    
+    }
+    
+    
+    
+    /* 4. Contato e Atendimento */
+    
+    .contato {
+    
+    background-color: var(--cor-fundo);
+    
+    padding: 50px 0;
+    
+    text-align: center;
+    
+    }
+    
+    
+    
+    .contato h2 {
+    
+    margin-bottom: 20px;
+    
+    color: var(--cor-texto);
+    
+    }
+    
+    
+    
+    .redes-sociais {
+    
+    margin-top: 20px;
+    
+    display: flex;
+    
+    justify-content: center;
+    
+    gap: 20px;
+    
+    flex-wrap: wrap; /* Para ser responsivo */
+    
+    }
+    
+    
+    
+    .rede {
+    
+    font-size: 1.1em;
+    
+    padding: 10px 20px;
+    
+    border-radius: 20px;
+    
+    color: var(--cor-clara);
+    
+    transition: opacity 0.3s;
+    
+    }
+    
+    
+    
+    .rede:hover {
+    
+    opacity: 0.8;
+    
+    }
+    
+    
+    
+    .whatsapp {
+    
+    background-color: #25d366; /* Verde WhatsApp */
+    
+    }
+    
+    
+    
+    .instagram {
+    
+    background-color: #e1306c; /* Rosa/Vermelho Instagram */
+    
+    }
+    
+    
+    
+    .email {
+    
+    background-color: #6c757d; /* Cinza */
+    
+    }
+    
+    
+    
+    /* 5. Rodapé */
+    
+    footer {
+    
+    background-color: var(--cor-secundaria);
+    
+    color: var(--cor-clara);
+    
+    padding: 20px 0;
+    
+    font-size: 0.9em;
+    
+    text-align: center;
+    
+    }
+    
+    
+    
+    footer .container {
+    
+    display: flex;
+    
+    flex-direction: column;
+    
+    gap: 10px;
+    
+    }
+    
+    
+    
+    footer a {
+    
+    color: var(--cor-clara);
+    
+    margin: 0 5px;
+    
+    }
+    
+    
+    
+    /* RESPONSIVIDADE (Ajustes para Celulares) */
+    
+    @media (max-width: 768px) {
+    
+    
+    header .container {
+    
+    flex-direction: column;
+    
+    gap: 15px;
+    
+    }
+    
+    
+    
+    header nav ul {
+    
+    flex-direction: column;
+    
+    gap: 10px;
+    
+    text-align: center;
+    
+    }
+    
+    
+    header h1 {
+    
+    margin-bottom: 10px;
+    
+    }
+    
+    
+    
+    .banner h2 {
+    
+    font-size: 2em;
+    
+    }
+    
+    
+    
+    .grid-produtos {
+    
+    grid-template-columns: 1fr; /* Produtos em coluna única no celular */
+    
+    }
+    
+    
+    
+    .carrinho-busca {
+    
+    margin-top: 10px;
+    
+    }
+    
+    
+    
+    footer .container {
+    
+    text-align: center;
+    
+    }
+    
+    }
